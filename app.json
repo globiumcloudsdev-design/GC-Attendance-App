@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "GC Attendance App",
+    "slug": "GC-EMS-App",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/App-Icon-(Dark)-02.jpg",
+    "scheme": "gcemsapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#262d39",
+        "foregroundImage": "./assets/App-Icon-(Dark)-02.jpg",
+        "monochromeImage": "./assets/App-Icon-(Dark)-02.jpg"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE"
+      ],
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.shoaib_raza.GCEMSApp"
+    },
+    "splash": {
+      "image": "./assets/App-Icon-(Dark)-01.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#262d39"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d13776ca-2f6a-409f-b590-766c11ea566b"
+      }
+    }
+  }
+}
